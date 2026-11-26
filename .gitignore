@@ -1,0 +1,8 @@
+/.work/
+/build/
+*.dll
+*.lib
+*.obj
+*.pdb
+*.exe
+*.tmp

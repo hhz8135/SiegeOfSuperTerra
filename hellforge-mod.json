@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "hhz8135.siege-of-super-terra",
+  "name": "泰拉围城：全敌降临 / Siege of Super Terra",
+  "version": "1.0.0",
+  "author": "hhz8135",
+  "description": "在原生敌军名册中混入终结族、机器人和光能族的巡逻、据点守军及增援。支持纯单族载具投送、增援波次交替和可选的敌方阵营统一。",
+  "gameplay": true,
+  "coop": "shared",
+  "code": {
+    "dll": "siege_of_super_terra.dll",
+    "sdk": 20,
+    "prebuilt": true,
+    "game": "25480438"
+  }
+}
